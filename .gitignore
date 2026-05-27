@@ -1,0 +1,175 @@
+# =========================================================
+# ROOT
+# =========================================================
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# =========================================================
+# FLUTTER / DART
+# =========================================================
+
+# Flutter
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/.pub-cache/
+app/.pub/
+app/build/
+
+# Generated
+app/lib/generated_plugin_registrant.dart
+
+# Dart
+app/*.lock
+
+# Coverage
+app/coverage/
+
+# Flutter Intl
+app/lib/generated/
+
+# Obfuscation
+app/app.*.symbols
+
+# Android
+app/android/.gradle/
+app/android/app/debug/
+app/android/app/profile/
+app/android/app/release/
+app/android/local.properties
+app/android/key.properties
+app/android/**/captures/
+
+# Android Studio
+app/android/.idea/
+
+# iOS
+app/ios/Pods/
+app/ios/.symlinks/
+app/ios/Flutter/Flutter.framework
+app/ios/Flutter/Flutter.podspec
+app/ios/Flutter/Generated.xcconfig
+app/ios/Flutter/flutter_export_environment.sh
+
+# macOS
+app/macos/Pods/
+
+# Linux
+app/linux/flutter/ephemeral/
+
+# Windows
+app/windows/flutter/ephemeral/
+
+# Web
+app/build/web/
+
+# =========================================================
+# FLUTTER GENERATED FILES
+# =========================================================
+app/**/*.freezed.dart
+app/**/*.g.dart
+
+# Optional:
+# Uncomment if generated files should NOT be committed
+# app/lib/generated/
+
+# =========================================================
+# GOLANG BACKEND
+# =========================================================
+
+# Go binaries
+backend/bin/
+backend/dist/
+backend/build/
+
+# Go vendor optional
+# backend/vendor/
+
+# Coverage
+backend/coverage.out
+
+# Air hot reload
+backend/tmp/
+
+# Logs
+backend/logs/
+
+# Env
+backend/.env
+
+# SQLite / Local DB
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# yt-dlp cache
+backend/cache/
+
+# Downloads temp
+backend/downloads/
+
+# =========================================================
+# MEDIA / CACHE
+# =========================================================
+
+cache/
+downloads/
+temp/
+tmp/
+
+# Audio/video cache
+*.m4a
+*.mp3
+*.aac
+*.wav
+*.flac
+*.mp4
+*.webm
+
+# Artwork cache
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Lyrics cache
+*.lrc
+
+# =========================================================
+# NODE (IF FUTURE TOOLING)
+# =========================================================
+node_modules/
+
+# =========================================================
+# DOCKER
+# =========================================================
+docker-data/
+
+# =========================================================
+# TEST / REPORTS
+# =========================================================
+coverage/
+test-results/
+
+# =========================================================
+# OS FILES
+# =========================================================
+ehthumbs.db
+Desktop.ini
